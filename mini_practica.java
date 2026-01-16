@@ -15,7 +15,7 @@ public class Mini_practica{
         suma = precio1+precio2+precio3;
         multiplicacion = suma*IVA;
         total = suma+multiplicacion;
-
+//hola
           System.out.print("su total es de: "+total);
 
         System.out.print("su IVA es de: "+multiplicacion);
